@@ -120,7 +120,6 @@ class Update extends Base
         ])));
 
         $queries = [
-            Query::equal('trigger', ['manual']),
             Query::equal('type', ['deployment']),
             Query::equal('deploymentResourceType', ['function']),
             Query::equal('deploymentResourceInternalId', [$function->getSequence()]),

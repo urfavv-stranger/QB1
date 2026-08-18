@@ -86,7 +86,7 @@ class Update extends Action
             dbForProject: $dbForProject,
             queueForEvents: $queueForEvents,
             authorization: $authorization,
-            type: Database::VAR_BIGINT,
+            type: 'bigint',
             default: $default,
             required: $required,
             min: $min,

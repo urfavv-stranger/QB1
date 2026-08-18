@@ -96,7 +96,7 @@ class Create extends Action
 
         $attribute = $this->createAttribute($databaseId, $collectionId, new Document([
             'key' => $key,
-            'type' => Database::VAR_BIGINT,
+            'type' => 'bigint',
             'size' => 8,
             'required' => $required,
             'default' => $default,
